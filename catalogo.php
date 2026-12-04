@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/db.php'; $page_title='Catalogo'; $active_page='catalogo'; require __DIR__.'/includes/header.php'; ?>
+<section class="subpage wrap"><span class="pill">♡ CATÁLOGO</span><h1>Nuestras <em>categorías</em></h1><p class="lead">Elige una categoría para consultar sus productos, precios y características.</p><div class="product-grid"><?php foreach($CATS as $slug=>$label): ?><article class="product-card"><h2><?=e($label)?></h2><p>Consulta los artículos disponibles.</p><a class="btn btn-pink" href="<?=$slug?>.php">Entrar →</a></article><?php endforeach; ?></div></section>
+<?php require __DIR__.'/includes/footer.php'; ?>

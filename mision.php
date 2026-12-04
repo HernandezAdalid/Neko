@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/db.php'; $page_title='Mision'; $active_page='mision'; require __DIR__.'/includes/header.php'; ?>
+<section class="subpage wrap"><div class="form-card"><span class="pill">✿ LO QUE NOS MUEVE</span><h1>Nuestra <em>misión</em></h1><p>Ofrecer productos inspirados en la cultura japonesa y el estilo kawaii, brindando una experiencia de compra accesible, organizada y agradable, con atención cercana y compromiso con nuestros clientes.</p></div></section>
+<?php require __DIR__.'/includes/footer.php'; ?>

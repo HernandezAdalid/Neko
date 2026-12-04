@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../includes/db.php'; require_admin(); csrf_check(); $id=(int)($_POST['id']??0); $s=$pdo->prepare('DELETE FROM productos WHERE id=?');$s->execute([$id]);flash('Producto eliminado.');header('Location: productos.php');exit; ?>

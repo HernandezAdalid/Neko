@@ -1,0 +1,131 @@
+:root{
+ --sakura:#F8B8CC;--pink:#D63384;--sky:#A9D6F5;--plum:#5A2A45;
+ --ink:#67495A;--muted:#8C7180;--white:#fff;--cream:#FFF8F4;
+ --shadow:0 16px 40px rgba(112,65,91,.11);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"Nunito",sans-serif;background:var(--cream) url("../gif/fondo.gif") center/cover fixed no-repeat}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(255,249,250,.78)}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1120px,calc(100% - 44px));margin-inline:auto}
+.page{opacity:0;visibility:hidden;transition:opacity .7s ease,visibility .7s ease}
+.page.visible{opacity:1;visibility:visible}
+.welcome{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(145deg,rgba(255,232,239,.98),rgba(232,247,255,.98));transition:opacity .7s,visibility .7s}
+.welcome.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-logo{width:min(220px,55vw);height:min(220px,55vw);object-fit:contain;animation:bounce 1.4s ease-in-out infinite alternate}
+.welcome-kicker{margin:16px 0 3px;color:var(--pink);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.76rem}
+.welcome h1{margin:4px 0;color:var(--plum);font:600 clamp(2rem,6vw,3.2rem) "Fredoka",sans-serif}
+.welcome-hearts{color:var(--pink);letter-spacing:9px}
+.welcome-enter,.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:30px;padding:13px 24px;font-weight:900;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.welcome-enter{margin-top:24px;color:white;background:var(--pink);box-shadow:0 8px 20px #d6338430}
+.welcome-enter:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #d6338430}
+@keyframes bounce{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-14px) rotate(2deg)}}
+.header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px max(22px,calc((100% - 1120px)/2));background:rgba(255,255,255,.9);backdrop-filter:blur(15px);box-shadow:0 5px 25px #70415b12}
+.brand{display:flex;align-items:center;gap:11px;color:var(--plum);font:600 1.45rem "Fredoka",sans-serif;white-space:nowrap}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;background:#fff;border:2px solid var(--sakura)}
+.brand b,.footer-brand b{color:var(--pink)}
+.menu{display:flex;align-items:center;gap:7px}
+.menu a{padding:10px 14px;border-radius:22px;font-weight:800;font-size:.94rem;transition:.2s}
+.menu a:hover,.menu a:focus-visible{background:#fff0f5;color:var(--pink)}
+.menu-toggle{display:none;width:44px;height:42px;border:0;border-radius:13px;background:#fff0f5;cursor:pointer}
+.menu-toggle span{display:block;height:3px;margin:5px 2px;border-radius:4px;background:var(--pink);transition:.2s}
+.hero{min-height:570px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:30px;padding-top:55px;padding-bottom:60px}
+.hero-copy{padding:35px 0}
+.pill{display:inline-block;padding:8px 15px;border-radius:25px;background:#fff0f5;color:var(--pink);font-size:.78rem;font-weight:900;letter-spacing:1px}
+.hero h1{margin:20px 0;color:var(--plum);font:600 clamp(2.7rem,6vw,4.8rem)/1.08 "Fredoka",sans-serif;letter-spacing:-1px}
+.hero h1 em{color:var(--pink);font-style:normal}
+.hero-copy p{max-width:560px;color:#806879;font-size:1.08rem;line-height:1.85}
+.btn-pink{margin-top:15px;color:#fff;background:var(--pink);box-shadow:0 8px 20px #d6338425}
+.btn-pink span{font-size:1.2rem}
+.hero-art{position:relative;min-height:390px;display:grid;place-items:center}
+.art-circle{width:min(310px,72vw);aspect-ratio:1;border-radius:48% 52% 45% 55%;display:grid;place-content:center;text-align:center;background:linear-gradient(145deg,#f9c7d7,#fbe4ed 60%,#cce9fb);box-shadow:var(--shadow);transform:rotate(-7deg);border:9px solid #ffffffa8}
+.art-circle span{font:600 4rem "Fredoka",sans-serif;color:var(--plum)}
+.art-circle b{font-size:3rem;color:var(--pink)}
+.art-cloud{position:absolute;top:35px;right:8%;font-size:5rem;color:#9bcff0}
+.art-caption{position:absolute;bottom:28px;right:8%;padding:9px 17px;border-radius:25px;background:#fff;color:var(--pink);font:500 1.1rem "Fredoka",sans-serif;transform:rotate(5deg);box-shadow:var(--shadow)}
+.spark{position:absolute;color:var(--pink);font-size:2.6rem}.spark-one{left:8%;top:25%}.spark-two{right:4%;bottom:20%;color:#79bde7}
+.catalog{padding:55px 0 75px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:27px}
+.eyebrow{color:var(--pink);font-size:.76rem;font-weight:900;letter-spacing:1.6px}
+.section-heading h2,.about-card h2{margin:7px 0 0;color:var(--plum);font:600 clamp(2rem,4vw,2.8rem) "Fredoka",sans-serif}
+.heading-flower{font-size:3rem;color:var(--pink)}
+.category-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.category-card{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px 12px;border:1px solid #fff;border-radius:25px;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}
+.category-card:hover{transform:translateY(-7px);box-shadow:0 20px 35px #70415b20}
+.cat-pink{background:#fde3eb}.cat-blue{background:#e3f3ff}.cat-lilac{background:#eee8fb}.cat-cream{background:#fff0df}.cat-mint{background:#e4f5ed}
+.category-emoji{font-size:3.4rem;filter:drop-shadow(0 5px 4px #70415b12)}
+.category-name{color:var(--plum);font:600 1.35rem "Fredoka",sans-serif}
+.category-link{color:var(--muted);font-size:.82rem;font-weight:800}.category-link b{color:var(--pink);padding-left:4px}
+.catalog-note{text-align:center;color:var(--muted);margin:26px 0 0;font-size:.95rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:10px 0 90px}
+.about-card{padding:38px 35px;text-align:center;border:1px solid white;border-radius:28px;background:#ffffffeb;box-shadow:var(--shadow)}
+.mission{border-top:6px solid var(--sakura)}.vision{border-top:6px solid var(--sky)}
+.about-icon{font-size:2.6rem;margin-bottom:10px}
+.about-card p{max-width:450px;margin:18px auto 0;line-height:1.85;color:#806879}
+.footer{background:#fffdfdF2;border-top:1px solid #fff}
+.footer-inner{display:flex;justify-content:space-between;gap:40px;padding-top:45px;padding-bottom:35px}
+.footer-brand>a{font:600 1.8rem "Fredoka",sans-serif;color:var(--plum)}
+.footer-brand p{color:var(--muted)}
+.footer-stamp{display:inline-block;margin-top:10px;padding:8px 13px;border-radius:20px;background:#fff0f5;color:var(--pink);font-size:.76rem;font-weight:900;letter-spacing:1px}
+.footer-social{display:grid;grid-template-columns:1fr 1fr;gap:10px 15px}
+.footer-social h3{grid-column:1/-1;margin:0 0 5px;color:var(--plum);font:600 1.35rem "Fredoka",sans-serif}
+.footer-social a{display:flex;flex-direction:column;gap:2px;padding:9px 13px;border-radius:14px;background:#edf7fd;color:#477d9d;font-weight:900}
+.footer-social a:hover{background:#fff0f5;color:var(--pink)}
+.footer-social small{font-size:.68rem;font-weight:700;color:#967f8d}
+.copyright{padding:17px 20px;text-align:center;border-top:1px solid #f4e8ed;color:#8d7783;font-size:.85rem}
+@media(max-width:850px){.category-grid{grid-template-columns:repeat(3,1fr)}.hero{min-height:unset}.header{padding-inline:22px}}
+@media(max-width:680px){
+ .header{padding:10px 17px}.brand{font-size:1.15rem}.brand img{width:44px;height:44px}
+ .menu-toggle{display:block}.menu{position:absolute;top:calc(100% + 8px);left:14px;right:14px;display:flex;flex-direction:column;align-items:stretch;gap:3px;padding:10px;border:1px solid white;border-radius:19px;background:#fffffff5;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.2s}
+ .menu.open{opacity:1;visibility:visible;transform:translateY(0)}.menu a{text-align:center}
+ .menu-toggle.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}.menu-toggle.open span:nth-child(2){opacity:0}.menu-toggle.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+ .hero{grid-template-columns:1fr;text-align:center;gap:0;padding-top:25px;padding-bottom:25px}.hero-copy{padding:30px 0 5px}.hero-copy p{margin-inline:auto}.hero-art{min-height:300px}.art-circle{width:235px}.art-circle span{font-size:3rem}
+ .catalog{padding:40px 0 55px}.category-grid{grid-template-columns:repeat(2,1fr);gap:12px}.category-card{min-height:175px}.about{grid-template-columns:1fr;padding-bottom:55px}.about-card{padding:30px 22px}
+ .footer-inner{flex-direction:column;text-align:center}.footer-social{max-width:440px;margin:auto;width:100%;text-align:left}.footer-brand>a{font-size:1.6rem}
+}
+@media(max-width:380px){.category-grid{grid-template-columns:1fr 1fr}.category-card{min-height:155px}.brand{font-size:1rem}.brand img{width:39px;height:39px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Navegación entre páginas */
+.menu a.active{background:#fff0f5;color:var(--pink)}
+.subpage{min-height:58vh;padding-top:75px;padding-bottom:85px;text-align:center}
+.subpage h1{margin:18px 0 12px;color:var(--plum);font:600 clamp(2.5rem,6vw,4rem)/1.1 "Fredoka",sans-serif}
+.subpage h1 em{color:var(--pink);font-style:normal}
+.lead{max-width:680px;margin:0 auto 35px;color:#806879;font-size:1.08rem;line-height:1.8}
+.catalog-page-grid{max-width:1000px;margin:35px auto 0;grid-template-columns:repeat(4,1fr)}
+.category-detail{padding-top:55px}
+.category-hero-icon{font-size:5rem;margin:22px auto 0;filter:drop-shadow(0 8px 8px #70415b18)}
+.coming-soon{max-width:620px;margin:35px auto 0;padding:38px 30px;border:1px solid #fff;border-radius:28px;background:#ffffffed;box-shadow:var(--shadow)}
+.coming-soon>span{font-size:2.5rem}.coming-soon h2{margin:8px 0;color:var(--plum);font:600 2rem "Fredoka",sans-serif}.coming-soon p{color:#806879;line-height:1.8}
+.standalone-card{max-width:760px;margin:0 auto;padding:55px 45px}
+.standalone-card h1{font-size:clamp(2.3rem,5vw,3.4rem)}
+.standalone-card>p{max-width:600px;margin:20px auto 28px;color:#806879;font-size:1.08rem;line-height:1.95}
+.home-about{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:0 0 85px}
+.home-about .about-card{padding:35px 28px}
+.home-about .about-card p{color:#806879;line-height:1.7}
+.contact-list{max-width:490px;margin:25px auto;text-align:left}
+.contact-list p{padding:12px 16px;border-radius:14px;background:#edf7fd;color:#477d9d}
+@media(max-width:850px){.catalog-page-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.subpage{padding-top:45px;padding-bottom:55px}.catalog-page-grid{grid-template-columns:repeat(2,1fr)}.standalone-card{padding:35px 22px}.home-about{grid-template-columns:1fr;padding-bottom:55px}}
+
+/* Componentes integrados: dropdown, formularios, tablas y sustentabilidad */
+.nav-drop{position:relative}.drop-trigger{display:block;padding:10px 14px;border-radius:22px;font-weight:800;font-size:.94rem}.dropdown{display:none;position:absolute;top:100%;left:0;min-width:190px;padding:9px;border:1px solid #f7dce7;border-radius:16px;background:#fff;box-shadow:var(--shadow);z-index:50}.nav-drop:hover .dropdown,.nav-drop:focus-within .dropdown{display:grid}.dropdown a{padding:10px 12px;border-radius:10px;font-weight:800}.dropdown a:hover{background:#fff0f5;color:var(--pink)}.login-nav{background:#fff0f5;color:var(--pink)!important}.btn-blue{margin:15px 0 0 8px;background:#dff2ff;color:#477d9d}.media-panel,.spec-card,.form-card{margin:28px auto;padding:30px;border:1px solid white;border-radius:25px;background:#ffffffed;box-shadow:var(--shadow)}.media-panel{text-align:center}.media-link{display:inline-flex;margin:8px;padding:12px 18px;border-radius:20px;background:#edf7fd;color:#477d9d;font-weight:900}.table-scroll{overflow-x:auto;margin:25px auto}.product-table{width:100%;border-collapse:collapse;background:#fff;border-radius:15px;overflow:hidden;box-shadow:var(--shadow);text-align:left}.product-table caption{padding:14px;font-weight:900;color:var(--plum)}.product-table th{background:#f8dce7;color:var(--plum)}.product-table th,.product-table td{padding:14px;border-bottom:1px solid #f1e3e9;min-width:120px}.product-table tr:nth-child(even){background:#f3faff}.spec-card{max-width:850px;text-align:left;line-height:1.8}.spec-card h2,.sustain-grid h2{font-family:Fredoka,sans-serif;color:var(--plum)}.form-card{max-width:560px;text-align:left}.form-card h1{text-align:center;color:var(--plum);font:600 clamp(2.2rem,5vw,3.2rem) Fredoka,sans-serif}.form-card h1 em{color:var(--pink);font-style:normal}.form-card>p{text-align:center;line-height:1.7}.stack-form,.form-card form{display:grid;gap:16px}.form-card label{display:grid;gap:7px;font-weight:900;color:var(--plum)}.form-card input:not([type=radio]),.form-card select,.form-card textarea{width:100%;padding:13px 14px;border:1px solid #e8cbd8;border-radius:13px;background:#fff;font:inherit;color:var(--ink)}.demo-credentials,.notice{margin-top:20px;padding:15px;border-radius:14px;background:#edf7fd;line-height:1.7}.small-note{font-size:.82rem;color:var(--muted)}.text-link{display:inline-block;margin-top:18px;color:var(--pink);font-weight:900}.wide-form{max-width:900px}.survey-form{margin-top:25px}.question{margin:15px 0;padding:17px;border:1px solid #f0dce5;border-radius:16px;background:#fff}.question legend{padding:0 6px;color:var(--plum);font-weight:900}.choice{display:inline-flex!important;grid-template-columns:auto 1fr!important;align-items:center;margin:10px 16px 0 0;font-weight:700!important}.choice input{accent-color:var(--pink)}.sustain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.sustain-grid article{padding:20px;border-radius:18px;background:#f3faff;line-height:1.7}.sustain-grid article:nth-child(2){background:#fff0f5}.sustain-grid article:nth-child(3){background:#f2f7ed}.sustain-grid ul{padding-left:20px}.footer-social a{display:flex;flex-direction:row;align-items:center;gap:8px}.footer-social img{width:26px;height:26px}.flash-wrap{padding-top:12px}.flash{padding:12px 16px;margin:8px 0;border-radius:12px;background:#edf7fd;font-weight:800}.flash.success{background:#e8f6ed;color:#286744}.flash.error{background:#fff0f0;color:#a33}.flash.info{background:#edf7fd;color:#477d9d}
+@media(max-width:850px){.sustain-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.nav-drop{width:100%;text-align:center}.dropdown{position:static;display:none;width:100%;box-shadow:none;margin:0 auto 8px}.nav-drop:hover .dropdown,.nav-drop:focus-within .dropdown{display:grid}.menu.open .dropdown{display:grid}.menu .drop-trigger{text-align:center}.btn-blue{margin-left:0}.sustain-grid{grid-template-columns:1fr}.product-table{font-size:.85rem}.media-link{display:flex;justify-content:center}.choice{display:flex!important;margin:10px 0 0}.form-card{padding:25px 18px}}
+
+
+/* Panel administrativo y tablas CRUD */
+.admin-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.btn-soft{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:999px;background:#e8f5ff;color:#365b79;font-weight:800;text-decoration:none;border:1px solid #c8e4f8}
+.stack-form select,.stack-form textarea,.stack-form input,.form-card select,.form-card textarea,.form-card input{width:100%;padding:12px 14px;border:1px solid #e8c7d7;border-radius:14px;background:#fffafd;font:inherit;color:#5a2a45}
+.stack-form textarea,.form-card textarea{min-height:90px;resize:vertical}
+.link-button{background:none;border:0;color:#b52e70;text-decoration:underline;font:inherit;cursor:pointer;padding:5px}
+.product-table td form{display:inline}
+.nav-drop{position:relative}
+.dropdown{z-index:50}
+@media(max-width:850px){.admin-actions{flex-direction:column;align-items:stretch}}
+
+/* Imágenes de productos numeradas: assets/img/productos/1.jpg ... 100.jpg */
+.product-card .product-image{display:block;width:100%;height:220px;object-fit:contain;background:#fff7fb;border-radius:16px;margin:0 0 14px;padding:8px}

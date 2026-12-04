@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/db.php'; $page_title='Vision'; $active_page='vision'; require __DIR__.'/includes/header.php'; ?>
+<section class="subpage wrap"><div class="form-card"><span class="pill">♡ HACIA DÓNDE VAMOS</span><h1>Nuestra <em>visión</em></h1><p>Convertirnos en una tienda en línea reconocida por su variedad de artículos kawaii, su creatividad, la confianza de sus clientes y la mejora continua de sus servicios.</p></div></section>
+<?php require __DIR__.'/includes/footer.php'; ?>

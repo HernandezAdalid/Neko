@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/db.php'; $page_title='Contacto'; $active_page='contacto'; require __DIR__.'/includes/header.php'; ?>
+<section class="subpage wrap"><div class="form-card"><h1>Contáctanos</h1><p>Encuentra nuestros canales sociales en el pie de página. Sustituye los enlaces de ejemplo por las cuentas oficiales del negocio.</p><p>Correo: COLOCAR_CORREO_ELECTRONICO</p></div></section>
+<?php require __DIR__.'/includes/footer.php'; ?>
